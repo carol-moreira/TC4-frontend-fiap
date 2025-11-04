@@ -8,41 +8,41 @@ O objetivo deste projeto é desenvolver uma interface gráfica mobile robusta, i
 
 Esta aplicação servirá como interface para o sistema de blogging (cujo back-end em Node.js e front-end web em React foram desenvolvidos em fases anteriores), permitindo que docentes e estudantes interajam com os diversos endpoints REST já implementados.
 
-## ✨ Funcionalidades Implementadas
+# ✨ Funcionalidades Implementadas
 
 A interface gráfica mobile inclui as seguintes páginas e funcionalidades
 
-### Posts (Público)
-**Página Principal**: Exibe uma lista de todos os posts disponíveis, mostrando título, autor e breve descrição.
-**Busca**: Campo de busca para filtrar posts por palavras-chave.
-**Leitura de Post**: Exibe o conteúdo completo de um post selecionado.
+## Posts (Público)
+- **Página Principal**: Exibe uma lista de todos os posts disponíveis, mostrando título, autor e breve descrição.
+- **Busca**: Campo de busca para filtrar posts por palavras-chave.
+- **Leitura de Post**: Exibe o conteúdo completo de um post selecionado.
 
-### Gerenciamento (Docentes)
-**Autenticação**: Implementação de login para professores.
-**Criação de Postagens**: Formulário para que professores possam criar novas postagens (título, conteúdo, autor).
-**Edição de Postagens**: Formulário para que docentes possam editar postagens existentes.
-**Página Administrativa**: Exibe uma lista de todas as postagens com opções para editar e excluir cada post.
-**Autorização**: Apenas usuários autenticados (docentes) podem acessar as páginas de criação, edição e administração.
+## Gerenciamento (Docentes)
+- **Autenticação**: Implementação de login para professores.
+- **Criação de Postagens**: Formulário para que professores possam criar novas postagens (título, conteúdo, autor).
+- **Edição de Postagens**: Formulário para que docentes possam editar postagens existentes.
+- **Página Administrativa**: Exibe uma lista de todas as postagens com opções para editar e excluir cada post.
+- **Autorização**: Apenas usuários autenticados (docentes) podem acessar as páginas de criação, edição e administração.
 
-### CRUD de Usuários
-**Professores**:
-      Formulário para cadastro de outros professores.
-      Formulário para edição de docentes cadastrados.
-      Listagem paginada de professores com botões de editar e excluir.
-**Estudantes**:
-      Funcionalidades de CRUD (Criar, Editar, Listar com paginação, Excluir) replicadas para a gestão de alunos.
+# CRUD de Usuários
+**Professores**: <br>
+      - Formulário para cadastro de outros professores. <br>
+      - Formulário para edição de docentes cadastrados. <br>
+      - Listagem paginada de professores com botões de editar e excluir. <br><br>
+**Estudantes**: <br>
+      - Funcionalidades de CRUD (Criar, Editar, Listar com paginação, Excluir) replicadas para a gestão de alunos.
 
-## 🔗 Integração com Back-End
+# 🔗 Integração com Back-End
 
 A aplicação mobile realiza chamadas aos endpoints REST do back-end para:
 
-  - Autenticação (Login)[cite: 95].
+  - Autenticação (Login).
   - Obter, criar, editar e excluir posts.
   - Obter, criar, editar e excluir alunos.
   - Obter, criar, editar e excluir professores.
   - Validar permissões (docentes podem modificar, alunos podem visualizar).
 
-## 🏛️ Arquitetura da Aplicação
+# 🏛️ Arquitetura da Aplicação
 *(Conforme solicitado no item 4 da documentação )*
 
 **[Esta seção deve ser preenchida pelo grupo]**
@@ -52,17 +52,17 @@ A aplicação mobile realiza chamadas aos endpoints REST do back-end para:
 > Detalhe como a estilização foi organizada.>
 > Mencione como a comunicação com a API foi estruturada.
 
-## 🚀 Como Rodar o Projeto
+# 🚀 Como Rodar o Projeto
 
 Siga as instruções abaixo para configurar e executar o projeto em seu ambiente de desenvolvimento.
 
-### Pré-requisitos
+## Pré-requisitos
 * [Node.js](https://nodejs.org/en/) (v18 ou superior)
 * [Yarn](https://yarnpkg.com/) ou [NPM](https://www.npmjs.com/)
 * Ambiente de desenvolvimento React Native configurado (Android Studio / Xcode).
 * Acesso ao servidor back-end da aplicação.
 
-### Guia de Uso (Setup Inicial)
+## Guia de Uso (Setup Inicial)
 *(Conforme solicitado no item 4 da documentação)*
 
 1.  **Clone o repositório:**
